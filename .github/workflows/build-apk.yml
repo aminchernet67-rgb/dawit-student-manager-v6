@@ -21,7 +21,8 @@ jobs:
           chmod +x gradlew
       - name: Build Debug APK
         run: ./gradlew assembleDebug --stacktrace
-      - uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v4
         with:
           name: Dawit-Demissie-Student-App-APK
-        path: app/build/outputs/apk/debug/*.apk
+          path: app/build/outputs/apk/debug/*.apk
+
